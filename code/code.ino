@@ -1,3 +1,5 @@
+// run with Arduino IDE
+// before compailing install esp32 extension
 // defining OUTPUT PINs
 #define GPIO2  2  // PIN number: 24
 #define GPIO4  4  // PIN number: 26
